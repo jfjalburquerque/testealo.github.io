@@ -134,7 +134,7 @@ Si fallas en dos o más, actualiza esos temas antes de seguir. Es mucho más bar
 
 En [Testealo](https://app.testealo.net) las preguntas de los temarios de Justicia se han redactado leyendo el **texto consolidado vigente del BOE**, no apuntes de otros años. Cada pregunta lleva su referencia: el artículo exacto del que sale, para que puedas comprobarlo.
 
-- **Gestión Procesal:** 66 de los 68 temas del programa oficial, más de 2.000 preguntas.
+- **Gestión Procesal:** los 68 temas del programa oficial, más de 2.000 preguntas.
 - **Tramitación Procesal:** 31 temas, más de 1.700 preguntas.
 - **Auxilio Judicial:** los 26 temas del programa, más de 1.400 preguntas.
 - **Tutor IA** que te explica por qué una respuesta es correcta, con la lógica procesal detrás.
