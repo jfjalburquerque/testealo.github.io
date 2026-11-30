@@ -9,12 +9,15 @@ keywords: "nota de corte auxiliar administrativo estado, nota de corte administr
 badge: "AGE · Notas de corte"
 image: /resources/imgs/og/notas-de-corte-age.png
 date: 2026-06-16 13:00:00 +0200
+last_modified_at: 2026-11-30 10:00:00 +0100
 cta_title: "Llega a la nota de corte con <em>Testealo</em>"
 cta_text: "Practica con miles de preguntas tipo test del temario de la AGE, mide tu nota en simulacros y deja que la IA te explique cada fallo. Empieza gratis, sin tarjeta."
 related_tests: [constitucion-espanola]
 ---
 
 Si preparas **Auxiliar Administrativo del Estado** o **Administrativo del Estado**, la pregunta del millón es la misma de siempre: **"¿con qué nota se saca plaza?"**. Y la respuesta honesta vuelve a ser que **no hay una nota de corte fija**: depende del **turno** (libre, discapacidad, promoción interna, estabilización), de **cuántas plazas se convoquen** y de **cuánta gente apruebe**. En esta guía recopilamos el histórico **real** de las notas de corte de la Administración General del Estado (AGE), con plazas, ratios y fuentes, para que sepas interpretar los números en lugar de memorizarlos.
+
+<div class="callout"><strong>Novedad:</strong> ya está publicada la convocatoria de 2026, con 1.450 plazas libres de Auxiliar y 2.300 de Administrativo. Te lo contamos en <a href="/blog/plazas-age-2026-auxiliar-administrativo-estado/">plazas de la AGE 2026: plazo, examen y temario</a>.</div>
 
 ## Qué es (y qué no es) la nota de corte
 
@@ -23,25 +26,25 @@ Si preparas **Auxiliar Administrativo del Estado** o **Administrativo del Estado
 Tres ideas clave antes de mirar las tablas:
 
 - **No confundas mínimo con nota de corte.** Para superar el examen hay que alcanzar unos **mínimos por parte/ejercicio**. La nota de corte puede coincidir con ese mínimo (cuando sobran plazas) o quedar muy por encima (cuando hay más aprobados que plazas).
-- **El examen ha cambiado de formato.** En las últimas convocatorias se unificó la estructura: en **Auxiliar (C2)** el examen es un **único ejercicio en dos partes** (Parte 1: test de conocimientos + psicotécnico; Parte 2: ofimática tipo test). En **Administrativo (C1)** también se pasó a **dos partes tipo test** y se eliminó la antigua prueba independiente de ofimática.
+- **El examen ha cambiado de formato.** En las últimas convocatorias se unificó la estructura: en **Auxiliar (C2)** el examen es un **único ejercicio en dos partes** (Parte 1: test del bloque I + psicotécnico; Parte 2: test del bloque II, actividad administrativa y ofimática). En **Administrativo (C1)** también se pasó a **dos partes tipo test** y se eliminó la antigua prueba independiente de ofimática.
 - **Mira tu turno.** Discapacidad y promoción interna tienen notas de corte propias, normalmente **más bajas** que el turno libre. Aquí nos centramos sobre todo en el **turno libre**, que es el mayoritario.
 
 ## Cómo puntúa hoy cada examen
 
 | Cuerpo | Composición del examen |
 |---|---|
-| **Auxiliar Administrativo del Estado (C2)** | Ejercicio único en dos partes: **Parte 1** (test teórico del temario + test psicotécnico) y **Parte 2** (ofimática tipo test). Se suman ambas para la nota final. |
-| **Administrativo del Estado (C1)** | Ejercicio único en dos partes tipo test: **Parte 1** (teórico/psicotécnico) y **Parte 2** (supuesto práctico). Desde 2019-2021 se eliminó la prueba de ofimática como ejercicio aparte. |
+| **Auxiliar Administrativo del Estado (C2)** | Ejercicio único en dos partes: **Parte 1** (30 preguntas del bloque I + 30 psicotécnicas) y **Parte 2** (50 preguntas del bloque II: atención al público, registro, administración electrónica y ofimática). Se suman ambas para la nota final. |
+| **Administrativo del Estado (C1)** | Ejercicio único en dos partes tipo test: **Parte 1** (40 preguntas de temario + 30 de informática y ofimática, sin psicotécnicos) y **Parte 2** (supuesto práctico de 20 preguntas). Desde 2019-2021 la ofimática ya no es un ejercicio aparte: va dentro de la Parte 1. |
 
 > Las estructuras y los mínimos pueden cambiar de una convocatoria a otra. **Consulta siempre las bases oficiales (BOE) de tu convocatoria.**
 
 ## Auxiliar Administrativo del Estado (C2): histórico
 
-Auxiliar es la oposición de la AGE con más demanda y, por tanto, la que mejor ilustra cómo se mueve la nota de corte. La última nota de corte definitiva publicada del **turno libre** se situó en **56,33 puntos** (mínimos: **30** en la Parte 1 teórica y **26,33** en la Parte 2 de ofimática). En el **cupo de discapacidad** bajó a **50,67**.
+Auxiliar es la oposición de la AGE con más demanda y, por tanto, la que mejor ilustra cómo se mueve la nota de corte. La última nota de corte definitiva publicada del **turno libre** se situó en **56,33 puntos** (mínimos: **30** en la Parte 1 teórica y **26,33** en la Parte 2, la del bloque II). En el **cupo de discapacidad** bajó a **50,67**.
 
 **Notas de corte del turno libre por convocatoria (Parte 1 + Parte 2):**
 
-| OEP / Convocatoria | Parte 1 (teórico) | Parte 2 (ofimática) | Nota de corte (suma) |
+| OEP / Convocatoria | Parte 1 (bloque I + psicotécnico) | Parte 2 (bloque II) | Nota de corte (suma) |
 |---|---|---|---|
 | 2015 | 51,00 | 17,33 | 68,33 |
 | 2016 | 46,33 | 15,00 | 61,33 |
